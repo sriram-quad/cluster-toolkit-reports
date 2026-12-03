@@ -2,9 +2,12 @@
 name: Cluster Toolkit Unified Reports (Mon-Fri 5:00 PM IST)
 
 # Automatically triggers every Monday-Friday at 11:30 UTC (5:00 PM Asia/Kolkata).
-# Generates the updated 13-column Excel tracker + unified HTML dashboard with
-# Gemini Auto-Verification, live CI checks, CodeQL, and CVEs, and publishes
-# straight to GitHub Pages (https://sriram-quad.github.io/cluster-toolkit-reports/).
+# Generates the updated 13-column Excel tracker, daily report, and unified HTML
+# dashboard (External PRs 5d+, live CI checks, CodeQL, and SBOM/OSV CVEs), and
+# publishes all three straight to GitHub Pages:
+#   - Dashboard    : https://sriram-quad.github.io/cluster-toolkit-reports/
+#   - Excel Sheet  : https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx
+#   - Daily Report : https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_chat_alert_latest.txt
 on:
   schedule:
   - cron: "30 11 * * 1-5"  # Mon-Fri 5:00 PM Asia/Kolkata (11:30 UTC)
@@ -21,7 +24,7 @@ on:
         default: false
         type: boolean
       refresh_security:
-        description: "Refresh live SBOM/OSV CVEs, Gemini Auto-Verify, and CI checks"
+        description: "Refresh live SBOM/OSV CVEs, Code Scanning, and CI checks"
         required: false
         default: true
         type: boolean
@@ -63,7 +66,7 @@ jobs:
           cp data/reports_cache/security_snapshot.json cluster_toolkit_reports/reports_cache/security_snapshot.json
         fi
 
-    - name: Collect External PRs (5d+) and Build 13-Column Excel Tracker
+    - name: Collect External PRs (5d+), Daily Report, and 13-Column Excel Tracker
       env:
         GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
         REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
@@ -77,7 +80,7 @@ jobs:
         fi
         python3 tools/github/cluster_toolkit_reports/stale_pr_collector.py           --repo "${REPO_NAME}"           --min-age-days "${MIN_AGE_DAYS}"           --output-dir cluster_toolkit_reports           --github-summary "${GITHUB_STEP_SUMMARY}"           --wait-on-ratelimit           "${EXTRA_ARGS[@]}"
 
-    - name: Build Unified Dashboard with Gemini Auto-Verification and Live CI
+    - name: Build Unified Reports Dashboard and Live CI
       env:
         GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
         REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
@@ -88,7 +91,7 @@ jobs:
         if [[ "${REFRESH_SECURITY}" != "true" ]]; then
           EXTRA_ARGS+=("--no-refresh")
         fi
-        python3 tools/github/cluster_toolkit_reports/build_reports_dashboard.py           --repo "${REPO_NAME}"           --output-dir cluster_toolkit_reports           --sheet-url "${SHEET_SHARE_URL}"           --github-summary "${GITHUB_STEP_SUMMARY}"           "${EXTRA_ARGS[@]}"
+        python3 tools/github/cluster_toolkit_reports/build_reports_dashboard.py           --repo "${REPO_NAME}"           --output-dir cluster_toolkit_reports           --sheet-url "${SHEET_SHARE_URL}"           --excel-url "./stale_pr_master_tracker.xlsx"           --github-summary "${GITHUB_STEP_SUMMARY}"           "${EXTRA_ARGS[@]}"
 
     - name: Save updated report history and cache
       uses: actions/cache/save@v4
@@ -99,17 +102,18 @@ jobs:
           cluster_toolkit_reports/reports_cache
         key: ctk-reports-v2-${{ github.run_id }}
 
-    - name: Upload Dashboard and Excel Artifacts
+    - name: Upload Dashboard, Daily Report, and Excel Artifacts
       uses: actions/upload-artifact@v4
       with:
         name: cluster-toolkit-reports-${{ github.run_number }}
         path: |
           cluster_toolkit_reports/reports_dashboard.html
           cluster_toolkit_reports/stale_pr_master_tracker.xlsx
+          cluster_toolkit_reports/stale_pr_chat_alert_latest.txt
           cluster_toolkit_reports/daily/
         retention-days: 90
 
-    - name: Publish Updated Dashboard and Excel to GitHub Pages
+    - name: Publish Updated Dashboard, Daily Report, and Excel to GitHub Pages
       env:
         REPORTS_PAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
@@ -123,6 +127,7 @@ jobs:
         GCHAT_WEBHOOK_URL: ${{ secrets.GCHAT_WEBHOOK_URL }}
         DASHBOARD_URL: "https://sriram-quad.github.io/cluster-toolkit-reports/"
         EXCEL_URL: "https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx"
+        REPORT_URL: "https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_chat_alert_latest.txt"
       run: |
         if [[ -z "${GCHAT_WEBHOOK_URL}" ]]; then
           echo "GCHAT_WEBHOOK_URL secret not configured; skipping Chat alert."
@@ -139,7 +144,8 @@ jobs:
             "text": (
                 f"{alert_text}\n"
                 f"Live Dashboard: {os.environ['DASHBOARD_URL']}\n"
-                f"Excel Tracker: {os.environ['EXCEL_URL']}"
+                f"Excel Tracker: {os.environ['EXCEL_URL']}\n"
+                f"Daily Report: {os.environ['REPORT_URL']}"
             )
         }).encode("utf-8")
         req = urllib.request.Request(
