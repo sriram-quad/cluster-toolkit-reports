@@ -1,0 +1,153 @@
+---
+name: Cluster Toolkit Unified Reports (Mon-Fri 5:00 PM IST)
+
+# Automatically triggers every Monday-Friday at 11:30 UTC (5:00 PM Asia/Kolkata).
+# Generates the updated 13-column Excel tracker + unified HTML dashboard with
+# Gemini Auto-Verification, live CI checks, CodeQL, and CVEs, and publishes
+# straight to GitHub Pages (https://sriram-quad.github.io/cluster-toolkit-reports/).
+on:
+  schedule:
+  - cron: "30 11 * * 1-5"  # Mon-Fri 5:00 PM Asia/Kolkata (11:30 UTC)
+  workflow_dispatch:
+    inputs:
+      min_age_days:
+        description: "Minimum PR age in days for external PR tracking (default: 5 days)"
+        required: false
+        default: "5"
+        type: string
+      exclude_quad:
+        description: "Exclude *-quad partner PRs (included by default)"
+        required: false
+        default: false
+        type: boolean
+      refresh_security:
+        description: "Refresh live SBOM/OSV CVEs, Gemini Auto-Verify, and CI checks"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: cluster-toolkit-reports-daily
+  cancel-in-progress: false
+
+jobs:
+  daily-reports:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        persist-credentials: false
+
+    - name: Restore rolling report history and cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          cluster_toolkit_reports/history
+          cluster_toolkit_reports/reports_cache
+        key: ctk-reports-v2-${{ github.run_id }}
+        restore-keys: |
+          ctk-reports-v2-
+
+    - name: Seed baseline history and security cache
+      run: |
+        mkdir -p cluster_toolkit_reports/history cluster_toolkit_reports/reports_cache
+        if compgen -G "data/history/*.json" > /dev/null; then
+          cp -n data/history/*.json cluster_toolkit_reports/history/
+        fi
+        if [[ -f "data/reports_cache/security_snapshot.json" && ! -f "cluster_toolkit_reports/reports_cache/security_snapshot.json" ]]; then
+          cp data/reports_cache/security_snapshot.json cluster_toolkit_reports/reports_cache/security_snapshot.json
+        fi
+
+    - name: Collect External PRs (5d+) and Build 13-Column Excel Tracker
+      env:
+        GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
+        REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+        MIN_AGE_DAYS: ${{ inputs.min_age_days || '5' }}
+        EXCLUDE_QUAD: ${{ inputs.exclude_quad || 'false' }}
+        SHEET_SHARE_URL: ${{ vars.STALE_PR_SHEET_URL || '' }}
+      run: |
+        EXTRA_ARGS=()
+        if [[ "${EXCLUDE_QUAD}" == "true" ]]; then
+          EXTRA_ARGS+=("--exclude-quad")
+        fi
+        python3 tools/github/cluster_toolkit_reports/stale_pr_collector.py           --repo "${REPO_NAME}"           --min-age-days "${MIN_AGE_DAYS}"           --output-dir cluster_toolkit_reports           --github-summary "${GITHUB_STEP_SUMMARY}"           --wait-on-ratelimit           "${EXTRA_ARGS[@]}"
+
+    - name: Build Unified Dashboard with Gemini Auto-Verification and Live CI
+      env:
+        GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
+        REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+        SHEET_SHARE_URL: ${{ vars.STALE_PR_SHEET_URL || '' }}
+        REFRESH_SECURITY: ${{ inputs.refresh_security || 'true' }}
+      run: |
+        EXTRA_ARGS=()
+        if [[ "${REFRESH_SECURITY}" != "true" ]]; then
+          EXTRA_ARGS+=("--no-refresh")
+        fi
+        python3 tools/github/cluster_toolkit_reports/build_reports_dashboard.py           --repo "${REPO_NAME}"           --output-dir cluster_toolkit_reports           --sheet-url "${SHEET_SHARE_URL}"           --github-summary "${GITHUB_STEP_SUMMARY}"           "${EXTRA_ARGS[@]}"
+
+    - name: Save updated report history and cache
+      uses: actions/cache/save@v4
+      if: always()
+      with:
+        path: |
+          cluster_toolkit_reports/history
+          cluster_toolkit_reports/reports_cache
+        key: ctk-reports-v2-${{ github.run_id }}
+
+    - name: Upload Dashboard and Excel Artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: cluster-toolkit-reports-${{ github.run_number }}
+        path: |
+          cluster_toolkit_reports/reports_dashboard.html
+          cluster_toolkit_reports/stale_pr_master_tracker.xlsx
+          cluster_toolkit_reports/daily/
+        retention-days: 90
+
+    - name: Publish Updated Dashboard and Excel to GitHub Pages
+      env:
+        REPORTS_PAGES_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+        SHEET_SHARE_URL: ${{ vars.STALE_PR_SHEET_URL || '' }}
+      run: |
+        python3 tools/github/cluster_toolkit_reports/publish_gh_pages.py           --output-dir cluster_toolkit_reports           --remote "https://github.com/${GITHUB_REPOSITORY}.git"           --branch gh-pages           --repo "${REPO_NAME}"           --sheet-url "${SHEET_SHARE_URL}"           --no-refresh
+
+    - name: Post summary to Google Chat (optional)
+      if: success()
+      env:
+        GCHAT_WEBHOOK_URL: ${{ secrets.GCHAT_WEBHOOK_URL }}
+        DASHBOARD_URL: "https://sriram-quad.github.io/cluster-toolkit-reports/"
+        EXCEL_URL: "https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx"
+      run: |
+        if [[ -z "${GCHAT_WEBHOOK_URL}" ]]; then
+          echo "GCHAT_WEBHOOK_URL secret not configured; skipping Chat alert."
+          exit 0
+        fi
+        python3 - << 'EOF'
+        import json
+        import os
+        from pathlib import Path
+        import urllib.request
+
+        alert_text = Path("cluster_toolkit_reports/stale_pr_chat_alert_latest.txt").read_text(encoding="utf-8")
+        payload = json.dumps({
+            "text": (
+                f"{alert_text}\n"
+                f"Live Dashboard: {os.environ['DASHBOARD_URL']}\n"
+                f"Excel Tracker: {os.environ['EXCEL_URL']}"
+            )
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            os.environ["GCHAT_WEBHOOK_URL"],
+            data=payload,
+            headers={"Content-Type": "application/json; charset=UTF-8"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            print(f"Posted Google Chat alert (HTTP {resp.status}).")
+        EOF
