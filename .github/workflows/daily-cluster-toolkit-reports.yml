@@ -1,22 +1,27 @@
 ---
-name: Cluster Toolkit Unified Reports (Mon-Fri 5:00 PM IST)
+name: Cluster Toolkit Unified Reports (Daily 5:00 PM IST)
 
-# Automatically triggers every Monday-Friday at 11:30 UTC (5:00 PM Asia/Kolkata).
-# Generates the updated 13-column Excel tracker, daily report, and unified HTML
-# dashboard (External PRs 5d+, live CI checks, CodeQL, and SBOM/OSV CVEs), and
-# publishes all three straight to GitHub Pages:
+# Automatically triggers every day (Monday-Sunday, all 7 days) at 11:30 UTC (5:00 PM Asia/Kolkata).
+# Tracks New PRs (<14 days) and Stale PRs (14-100 days), builds the 13-column Excel
+# tracker, daily report, and unified HTML dashboard (Required checks, CodeQL, SBOM/OSV
+# CVEs), and publishes all three straight to GitHub Pages:
 #   - Dashboard    : https://sriram-quad.github.io/cluster-toolkit-reports/
 #   - Excel Sheet  : https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx
 #   - Daily Report : https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_chat_alert_latest.txt
 on:
   schedule:
-  - cron: "30 11 * * 1-5"  # Mon-Fri 5:00 PM Asia/Kolkata (11:30 UTC)
+  - cron: "30 11 * * *"  # Every day (Mon-Sun) 5:00 PM Asia/Kolkata (11:30 UTC)
   workflow_dispatch:
     inputs:
       min_age_days:
-        description: "Minimum PR age in days for external PR tracking (default: 5 days)"
+        description: "Minimum PR age in days for external PR tracking (default: 0 for New <14d + Stale 14-100d)"
         required: false
-        default: "5"
+        default: "0"
+        type: string
+      max_age_days:
+        description: "Maximum PR age in days for Stale PR tracking (default: 100)"
+        required: false
+        default: "100"
         type: string
       exclude_quad:
         description: "Exclude *-quad partner PRs (included by default)"
@@ -66,11 +71,12 @@ jobs:
           cp data/reports_cache/security_snapshot.json cluster_toolkit_reports/reports_cache/security_snapshot.json
         fi
 
-    - name: Collect External PRs (5d+), Daily Report, and 13-Column Excel Tracker
+    - name: Collect External PRs (New <14d & Stale 14-100d), Daily Report, and Excel Tracker
       env:
         GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
         REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
-        MIN_AGE_DAYS: ${{ inputs.min_age_days || '5' }}
+        MIN_AGE_DAYS: ${{ inputs.min_age_days || '0' }}
+        MAX_AGE_DAYS: ${{ inputs.max_age_days || '100' }}
         EXCLUDE_QUAD: ${{ inputs.exclude_quad || 'false' }}
         SHEET_SHARE_URL: ${{ vars.STALE_PR_SHEET_URL || '' }}
       run: |
@@ -78,7 +84,7 @@ jobs:
         if [[ "${EXCLUDE_QUAD}" == "true" ]]; then
           EXTRA_ARGS+=("--exclude-quad")
         fi
-        python3 tools/github/cluster_toolkit_reports/stale_pr_collector.py           --repo "${REPO_NAME}"           --min-age-days "${MIN_AGE_DAYS}"           --output-dir cluster_toolkit_reports           --github-summary "${GITHUB_STEP_SUMMARY}"           --wait-on-ratelimit           "${EXTRA_ARGS[@]}"
+        python3 tools/github/cluster_toolkit_reports/stale_pr_collector.py           --repo "${REPO_NAME}"           --min-age-days "${MIN_AGE_DAYS}"           --max-age-days "${MAX_AGE_DAYS}"           --output-dir cluster_toolkit_reports           --github-summary "${GITHUB_STEP_SUMMARY}"           --wait-on-ratelimit           "${EXTRA_ARGS[@]}"
 
     - name: Build Unified Reports Dashboard and Live CI
       env:
