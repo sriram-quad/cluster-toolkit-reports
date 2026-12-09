@@ -2,7 +2,7 @@
 name: Cluster Toolkit Unified Reports (Daily 5:00 PM IST)
 
 # Automatically triggers every day (Monday-Sunday, all 7 days) at 11:30 UTC (5:00 PM Asia/Kolkata).
-# Tracks New PRs (<14 days) and Stale PRs (14-100 days), builds the 13-column Excel
+# Tracks New PRs (<14 days) and Stale PRs (14-100 days), builds the 11-column Excel
 # tracker, daily report, and unified HTML dashboard (Required checks, CodeQL, SBOM/OSV
 # CVEs), and publishes all three straight to GitHub Pages:
 #   - Dashboard    : https://sriram-quad.github.io/cluster-toolkit-reports/

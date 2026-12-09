@@ -5,7 +5,7 @@ reporting suite for `GoogleCloudPlatform/cluster-toolkit`, tracking **New PRs (<
 and **Stale PRs (14–100d)**.
 
 - **Live Dashboard:** https://sriram-quad.github.io/cluster-toolkit-reports/
-- **Latest Excel Tracker (13-column `.xlsx` with New & Stale tabs):** https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx
+- **Latest Excel Tracker (11-column `.xlsx` with New & Stale tabs):** https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_master_tracker.xlsx
 - **Latest Daily Text Report:** https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_chat_alert_latest.txt
 - **GitHub Actions Schedule:** `.github/workflows/daily-cluster-toolkit-reports.yml` (`cron: "30 11 * * *"`)
 
