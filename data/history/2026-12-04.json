@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "day_name": "Fri",
-  "generated_at": "2026-12-04 17:47 UTC+05:30",
-  "generated_epoch": 1796386741,
+  "generated_at": "2026-12-04 18:08 UTC+05:30",
+  "generated_epoch": 1796387975,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
   "total_open_prs": 51,
@@ -14,10 +14,10 @@
       "title": "feat(ansible)!: upgrade Ansible to 14.6.0 on Python 3.12 and bump slurm-gcp to 6.13.4",
       "author": "aslam-quad",
       "change_type": "Merged",
-      "prev_last_action": "2026-12-03",
+      "prev_last_action": "2026-12-02",
       "curr_last_action": "2026-12-04",
       "waiting_on": "Done",
-      "prev_status": "Author @aslam-quad pushed updated commits on 2026-12-03 addressing review feedback; awaiting re-review from @Neelabh Goyal and @Adarsh Kullachi. CI checks: 2 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers), 22 passed, 59 pending (87 total).",
+      "prev_status": "Author @aslam-quad pushed follow-up commits on 2026-12-02; awaiting review from @Neelabh Goyal and @Adarsh Kullachi. CI checks: 5 failed (Cloud Docs PR Reminder, PR-test-gke-tpu-7x (hpc-toolkit-dev), PR-test-ml-a4x-highgpu-slurm (hpc-toolkit-dev) +2 more), 63 passed, 15 pending (87 total).",
       "curr_status": "PR was merged by @aslam-quad on 2026-12-04."
     }
   ],

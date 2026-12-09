@@ -71,6 +71,10 @@ jobs:
           cp data/reports_cache/security_snapshot.json cluster_toolkit_reports/reports_cache/security_snapshot.json
         fi
 
+    - name: Merge already-published history and Code Scanning data
+      run: |
+        python3 tools/github/cluster_toolkit_reports/shared_state.py           --output-dir cluster_toolkit_reports           --remote "https://github.com/${GITHUB_REPOSITORY}.git"           --branch gh-pages
+
     - name: Collect External PRs (New <14d & Stale 14-100d), Daily Report, and Excel Tracker
       env:
         GITHUB_TOKEN: ${{ secrets.UPSTREAM_READ_TOKEN || secrets.GITHUB_TOKEN }}
