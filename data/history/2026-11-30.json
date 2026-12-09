@@ -76,7 +76,8 @@
           "pr-label-validation"
         ]
       },
-      "status": "Author @aslam-quad pushed follow-up commits on 2026-11-16; awaiting review from @Arpit Agarwal. CI checks: 3 failed (PR-validation (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 17 passed, 68 pending (90 total)."
+      "status": "Author @aslam-quad pushed follow-up commits on 2026-11-16; awaiting review from @Arpit Agarwal. CI checks: 3 failed (PR-validation (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 17 passed, 68 pending (90 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6493,
@@ -124,7 +125,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Changes requested by @Adarsh Kullachi on 2026-11-01 (after 1 approval from @Vivek Vikram Singh); awaiting updated commits from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 6 failed (Build (508417052821), PR-test-ml-tpu-v5e-onspot-slurm (hpc-toolkit-dev), PR-test-ml-tpu-v5p-onspot-slurm (hpc-toolkit-dev) +3 more), 20 passed, 65 pending (92 total)."
+      "status": "Changes requested by @Adarsh Kullachi on 2026-11-01 (after 1 approval from @Vivek Vikram Singh); awaiting updated commits from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 6 failed (Build (508417052821), PR-test-ml-tpu-v5e-onspot-slurm (hpc-toolkit-dev), PR-test-ml-tpu-v5p-onspot-slurm (hpc-toolkit-dev) +3 more), 20 passed, 65 pending (92 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6495,
@@ -236,7 +238,8 @@
           "pre-commit-highest-dependencies"
         ]
       },
-      "status": "Author @ep-nag pushed updated commits on 2026-11-23 addressing feedback from @Vivek Vikram Singh; awaiting re-review. CI checks: 74 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +71 more), 16 passed, 0 pending (93 total)."
+      "status": "Author @ep-nag pushed updated commits on 2026-11-23 addressing feedback from @Vivek Vikram Singh; awaiting re-review. CI checks: 74 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +71 more), 16 passed, 0 pending (93 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6499,
@@ -280,7 +283,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Approved by @Adarsh Kullachi (1 approval); awaiting 2nd review and LGTM from @Arpit Agarwal. CI checks: 2 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers), 20 passed, 68 pending (93 total)."
+      "status": "Approved by @Adarsh Kullachi (1 approval); awaiting 2nd review and LGTM from @Arpit Agarwal. CI checks: 2 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers), 20 passed, 68 pending (93 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6529,
@@ -324,7 +328,8 @@
           "pr-label-validation"
         ]
       },
-      "status": "Gemini review suggestions and merge conflicts against develop need resolution by @ek-nag; awaiting review from @Arpit Agarwal and @Adarsh Kullachi. CI checks: 3 failed (PR-test-ml-tpu-v6e-onspot-slurm (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 20 passed, 67 pending (92 total)."
+      "status": "Gemini review suggestions and merge conflicts against develop need resolution by @ek-nag; awaiting review from @Arpit Agarwal and @Adarsh Kullachi. CI checks: 3 failed (PR-test-ml-tpu-v6e-onspot-slurm (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 20 passed, 67 pending (92 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6533,
@@ -367,7 +372,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @siddhartha-quad pushed updated commits on 2026-11-25 addressing review feedback; awaiting re-review from @Arpit Agarwal and @Adarsh Kullachi. CI checks: 2 failed (Build (508417052821), multi-approvers / multi-approvers), 18 passed, 61 pending (82 total)."
+      "status": "Author @siddhartha-quad pushed updated commits on 2026-11-25 addressing review feedback; awaiting re-review from @Arpit Agarwal and @Adarsh Kullachi. CI checks: 2 failed (Build (508417052821), multi-approvers / multi-approvers), 18 passed, 61 pending (82 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6550,
@@ -411,7 +417,8 @@
           "sync-assignees"
         ]
       },
-      "status": "Review feedback posted by @Ishita Chail and @Vivek Vikram Singh on 2026-11-19; awaiting response or code update from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-skills-full-eval (hpc-toolkit-dev), multi-approvers / multi-approvers, sync-assignees), 19 passed, 68 pending (91 total)."
+      "status": "Review feedback posted by @Ishita Chail and @Vivek Vikram Singh on 2026-11-19; awaiting response or code update from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-skills-full-eval (hpc-toolkit-dev), multi-approvers / multi-approvers, sync-assignees), 19 passed, 68 pending (91 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6563,
@@ -454,7 +461,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @deepakrajk-quad pushed updated commits on 2026-11-30 addressing review feedback; awaiting re-review from @Neelabh Goyal and @Saara Tyagi. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 19 passed, 62 pending (85 total)."
+      "status": "Author @deepakrajk-quad pushed updated commits on 2026-11-30 addressing review feedback; awaiting re-review from @Neelabh Goyal and @Saara Tyagi. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 19 passed, 62 pending (85 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6578,
@@ -566,7 +574,8 @@
           "pre-commit-highest-dependencies"
         ]
       },
-      "status": "Author @jrossthomson pushed updated commits on 2026-11-28 addressing review feedback; awaiting re-review from @Arpit Agarwal and @agrawalkhushi18. CI checks: 69 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +66 more), 15 passed, 0 pending (87 total)."
+      "status": "Author @jrossthomson pushed updated commits on 2026-11-28 addressing review feedback; awaiting re-review from @Arpit Agarwal and @agrawalkhushi18. CI checks: 69 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +66 more), 15 passed, 0 pending (87 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6590,
@@ -609,7 +618,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @deepakrajk-quad pushed follow-up commits on 2026-11-30; awaiting review from @Swarna Bharathi Mantena and @Vivek Vikram Singh. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 21 passed, 62 pending (88 total)."
+      "status": "Author @deepakrajk-quad pushed follow-up commits on 2026-11-30; awaiting review from @Swarna Bharathi Mantena and @Vivek Vikram Singh. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 21 passed, 62 pending (88 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6632,
@@ -653,7 +663,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @scott-nag pushed updated commits on 2026-11-30 addressing review feedback; awaiting re-review from @Arpit Agarwal. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 21 passed, 62 pending (88 total)."
+      "status": "Author @scott-nag pushed updated commits on 2026-11-30 addressing review feedback; awaiting re-review from @Arpit Agarwal. CI checks: 2 failed (PR-test-gke-tpu-v6e-flex (hpc-toolkit-dev), multi-approvers / multi-approvers), 21 passed, 62 pending (88 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6671,
@@ -696,7 +707,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Has 1 approval from @Swarna Bharathi Mantena, while @Adarsh Kullachi left review comments awaiting follow-up from @aslam-quad. Author replied to review comments on 2026-11-30. CI checks: 1 failed (multi-approvers / multi-approvers), 23 passed, 60 pending (87 total)."
+      "status": "Has 1 approval from @Swarna Bharathi Mantena, while @Adarsh Kullachi left review comments awaiting follow-up from @aslam-quad. Author replied to review comments on 2026-11-30. CI checks: 1 failed (multi-approvers / multi-approvers), 23 passed, 60 pending (87 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6689,
@@ -741,7 +753,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Review feedback posted by @Neelabh Goyal on 2026-11-30; awaiting response or code update from @sudheer-quad. Also pending review from @agrawalkhushi18. CI checks: 3 failed (Cloud Docs PR Reminder, PR-validation (hpc-toolkit-dev), multi-approvers / multi-approvers), 20 passed, 62 pending (87 total)."
+      "status": "Review feedback posted by @Neelabh Goyal on 2026-11-30; awaiting response or code update from @sudheer-quad. Also pending review from @agrawalkhushi18. CI checks: 3 failed (Cloud Docs PR Reminder, PR-validation (hpc-toolkit-dev), multi-approvers / multi-approvers), 20 passed, 62 pending (87 total).",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6729,
@@ -782,7 +795,8 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Review feedback posted by @Neelabh Goyal on 2026-11-30; awaiting response or code update from @aslam-quad. CI checks: 1 failed (multi-approvers / multi-approvers), 19 passed, 62 pending (84 total)."
+      "status": "Review feedback posted by @Neelabh Goyal on 2026-11-30; awaiting response or code update from @aslam-quad. CI checks: 1 failed (multi-approvers / multi-approvers), 19 passed, 62 pending (84 total).",
+      "pr_bucket": "New PR"
     },
     {
       "number": 6751,
@@ -825,7 +839,8 @@
           "PR-test-slurm-gcp-v6-rocky9 (hpc-toolkit-dev)"
         ]
       },
-      "status": "Changes requested by @Shubham Pal on 2026-11-30; awaiting updated commits or response from @scott-nag. Additional review requested from @Vivek Vikram Singh. Merge conflicts with develop must be resolved via rebase. CI checks: 1 failed (PR-test-slurm-gcp-v6-rocky9 (hpc-toolkit-dev)), 4 passed, 63 pending (69 total)."
+      "status": "Changes requested by @Shubham Pal on 2026-11-30; awaiting updated commits or response from @scott-nag. Additional review requested from @Vivek Vikram Singh. Merge conflicts with develop must be resolved via rebase. CI checks: 1 failed (PR-test-slurm-gcp-v6-rocky9 (hpc-toolkit-dev)), 4 passed, 63 pending (69 total).",
+      "pr_bucket": "New PR"
     },
     {
       "number": 6753,
@@ -934,7 +949,8 @@
           "sync-assignees"
         ]
       },
-      "status": "Author @louisbailleul pushed follow-up commits on 2026-11-27; awaiting review from @Swarna Bharathi Mantena and @Ishita Chail. CI checks: 68 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +65 more), 17 passed, 0 pending (88 total)."
+      "status": "Author @louisbailleul pushed follow-up commits on 2026-11-27; awaiting review from @Swarna Bharathi Mantena and @Ishita Chail. CI checks: 68 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +65 more), 17 passed, 0 pending (88 total).",
+      "pr_bucket": "New PR"
     }
   ]
 }

@@ -10,7 +10,7 @@ name: Cluster Toolkit Unified Reports (Daily 5:00 PM IST)
 #   - Daily Report : https://sriram-quad.github.io/cluster-toolkit-reports/stale_pr_chat_alert_latest.txt
 on:
   schedule:
-  - cron: "30 11 * * *"  # Every day (Mon-Sun) 5:00 PM Asia/Kolkata (11:30 UTC)
+  - cron: "23 11 * * *"  # Every day (Mon-Sun) ~4:53 PM Asia/Kolkata (off-peak minute to avoid :30 GitHub cron delays)
   workflow_dispatch:
     inputs:
       min_age_days:

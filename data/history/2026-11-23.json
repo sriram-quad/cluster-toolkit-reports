@@ -51,7 +51,8 @@
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
-      "status": "The author has committed updated changes; awaiting @Arpit Agarwal to review the changes."
+      "status": "The author has committed updated changes; awaiting @Arpit Agarwal to review the changes.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6493,
@@ -84,7 +85,8 @@
         "@Vivek Vikram Singh"
       ],
       "conflicts": "No",
-      "status": "The PR has received one approval from @Vivek Vikram Singh, while @Adarsh Kullachi has requested changes and is awaiting a response from the author."
+      "status": "The PR has received one approval from @Vivek Vikram Singh, while @Adarsh Kullachi has requested changes and is awaiting a response from the author.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6495,
@@ -117,7 +119,8 @@
         "@Adarsh Kullachi"
       ],
       "conflicts": "No",
-      "status": "The PR has received one approval from @Adarsh Kullachi, while @Vivek Vikram Singh has left review comments and is awaiting a response from the author."
+      "status": "The PR has received one approval from @Adarsh Kullachi, while @Vivek Vikram Singh has left review comments and is awaiting a response from the author.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6499,
@@ -150,7 +153,8 @@
         "@Adarsh Kullachi"
       ],
       "conflicts": "No",
-      "status": "The PR has received one approval from @Adarsh Kullachi and is awaiting a second review and approval from @Arpit Agarwal."
+      "status": "The PR has received one approval from @Adarsh Kullachi and is awaiting a second review and approval from @Arpit Agarwal.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6529,
@@ -182,7 +186,8 @@
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
-      "status": "There are Gemini suggestions on the changes; currently awaiting review from @Arpit Agarwal and @Adarsh Kullachi."
+      "status": "There are Gemini suggestions on the changes; currently awaiting review from @Arpit Agarwal and @Adarsh Kullachi.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6533,
@@ -214,7 +219,8 @@
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
-      "status": "The author has committed updated changes; awaiting @Arpit Agarwal and @Adarsh Kullachi to review the changes."
+      "status": "The author has committed updated changes; awaiting @Arpit Agarwal and @Adarsh Kullachi to review the changes.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6550,
@@ -246,7 +252,8 @@
       ],
       "approved_list": [],
       "conflicts": "No",
-      "status": "Reviewers @Ishita Chail and @Vivek Vikram Singh have left review comments and are awaiting a response from the author."
+      "status": "Reviewers @Ishita Chail and @Vivek Vikram Singh have left review comments and are awaiting a response from the author.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6563,
@@ -279,7 +286,8 @@
         "@Neelabh Goyal"
       ],
       "conflicts": "No",
-      "status": "The PR has received one approval from @Neelabh Goyal and is awaiting a second review and approval from @Saara Tyagi."
+      "status": "The PR has received one approval from @Neelabh Goyal and is awaiting a second review and approval from @Saara Tyagi.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6577,
@@ -312,7 +320,8 @@
       ],
       "approved_list": [],
       "conflicts": "No",
-      "status": "Reviewer @Vivek Vikram Singh has left review comments and is awaiting a response from the author. Also pending review from @Arpit Agarwal."
+      "status": "Reviewer @Vivek Vikram Singh has left review comments and is awaiting a response from the author. Also pending review from @Arpit Agarwal.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6578,
@@ -344,7 +353,8 @@
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
-      "status": "The author has committed updated changes; awaiting @Arpit Agarwal and @agrawalkhushi18 to review the changes."
+      "status": "The author has committed updated changes; awaiting @Arpit Agarwal and @agrawalkhushi18 to review the changes.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6632,
@@ -377,7 +387,8 @@
       ],
       "approved_list": [],
       "conflicts": "Yes",
-      "status": "Reviewer @Arpit Agarwal has requested changes and is awaiting a response from the author. Also pending review from @Adarsh Kullachi. Additionally, there are merge conflicts that need to be resolved."
+      "status": "Reviewer @Arpit Agarwal has requested changes and is awaiting a response from the author. Also pending review from @Adarsh Kullachi. Additionally, there are merge conflicts that need to be resolved.",
+      "pr_bucket": "Stale PR"
     },
     {
       "number": 6671,
@@ -408,7 +419,8 @@
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
-      "status": "The author has committed updated changes; awaiting @Adarsh Kullachi to review the changes."
+      "status": "The author has committed updated changes; awaiting @Adarsh Kullachi to review the changes.",
+      "pr_bucket": "New PR"
     }
   ]
 }
