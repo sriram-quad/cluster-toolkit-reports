@@ -1,12 +1,25 @@
 {
   "date": "2026-12-09",
   "day_name": "Wed",
-  "generated_at": "2026-12-09 09:55 UTC+05:30",
-  "generated_epoch": 1796790404,
+  "generated_at": "2026-12-09 17:00 UTC+05:30",
+  "generated_epoch": 1796815895,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
-  "total_open_prs": 56,
+  "total_open_prs": 54,
   "resolved_since_prev": [
+    {
+      "number": 6578,
+      "pr_id": "#6578",
+      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6578",
+      "title": "Update CAE Slurm blueprint with H4D RDMA, C4D-highmem, G4 GPUs, and Managed Lustre",
+      "author": "jrossthomson",
+      "change_type": "Merged",
+      "prev_last_action": "2026-12-08",
+      "curr_last_action": "2026-12-09",
+      "waiting_on": "Done",
+      "prev_status": "Approved by @agrawalkhushi18 and @Arpit Agarwal (2 approvals); ready for final maintainer verification/merge. CI checks: 22 passed, 62 pending (87 total, 0 failed).",
+      "curr_status": "PR was merged by @Neelabh Goyal on 2026-12-09."
+    },
     {
       "number": 6754,
       "pr_id": "#6754",
@@ -21,17 +34,17 @@
       "curr_status": "PR was merged by @Neelabh Goyal on 2026-12-08."
     },
     {
-      "number": 6811,
-      "pr_id": "#6811",
-      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6811",
-      "title": "fix(ofe,tools): harden DOM element construction, URL checks, and test socket binding",
+      "number": 6828,
+      "pr_id": "#6828",
+      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6828",
+      "title": "fix(ci): gate emergency-hotfix-priority on _HEAD_BRANCH in Cloud Build YAML",
       "author": "aslam-quad",
       "change_type": "Merged",
-      "prev_last_action": "2026-12-07",
-      "curr_last_action": "2026-12-08",
+      "prev_last_action": "2026-12-08",
+      "curr_last_action": "2026-12-09",
       "waiting_on": "Done",
-      "prev_status": "Approved by @Neelabh Goyal (1 approval); awaiting 2nd review and LGTM from @Swarna Bharathi Mantena and @Adarsh Kullachi. CI checks: 3 failed (PR-OFE-test (hpc-toolkit-dev), multi-approvers / multi-approvers, sync-assignees), 18 passed, 61 pending (84 total).",
-      "curr_status": "PR was merged by @aslam-quad on 2026-12-08."
+      "prev_status": "Has 1 approval from @Neelabh Goyal, while @Swarna Bharathi Mantena left review comments awaiting follow-up from @aslam-quad. CI checks: 1 failed (multi-approvers / multi-approvers), 19 passed, 61 pending (84 total).",
+      "curr_status": "PR was merged by @aslam-quad on 2026-12-09."
     }
   ],
   "rows": [
@@ -82,7 +95,10 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Changes requested by @Adarsh Kullachi on 2026-11-01 (after 1 approval from @Vivek Vikram Singh); awaiting updated commits from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 6 failed (Build (508417052821), PR-test-ml-tpu-v5e-onspot-slurm (hpc-toolkit-dev), PR-test-ml-tpu-v5p-onspot-slurm (hpc-toolkit-dev) +3 more), 20 passed, 65 pending (92 total)."
+      "status": "Changes requested by @Adarsh Kullachi on 2026-11-01 (after 1 approval from @Vivek Vikram Singh); awaiting updated commits from @ek-nag. Merge conflicts with develop must be resolved via rebase. CI checks: 6 failed (Build (508417052821), PR-test-ml-tpu-v5e-onspot-slurm (hpc-toolkit-dev), PR-test-ml-tpu-v5p-onspot-slurm (hpc-toolkit-dev) +3 more), 20 passed, 65 pending (92 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6495,
@@ -187,7 +203,12 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @ep-nag pushed updated commits on 2026-12-03 addressing feedback from @Vivek Vikram Singh; awaiting re-review. CI checks: 66 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +63 more), 17 passed, 0 pending (87 total)."
+      "status": "Author @ep-nag pushed updated commits on 2026-12-03 addressing feedback from @Vivek Vikram Singh; awaiting re-review. CI checks: 66 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +63 more), 17 passed, 0 pending (87 total).",
+      "required_failed": [
+        "PR-Go-1-26-build-test (hpc-toolkit-dev)",
+        "PR-validation (hpc-toolkit-dev)",
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6499,
@@ -298,7 +319,12 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Has 1 approval from @Adarsh Kullachi, while @Neelabh Goyal left review comments awaiting follow-up from @jacobw125. Also awaiting review from @Arpit Agarwal. CI checks: 66 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +63 more), 16 passed, 0 pending (86 total)."
+      "status": "Has 1 approval from @Adarsh Kullachi, while @Neelabh Goyal left review comments awaiting follow-up from @jacobw125. Also awaiting review from @Arpit Agarwal. CI checks: 66 failed (Cloud Docs PR Reminder, PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev) +63 more), 16 passed, 0 pending (86 total).",
+      "required_failed": [
+        "PR-Go-1-26-build-test (hpc-toolkit-dev)",
+        "PR-validation (hpc-toolkit-dev)",
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6529,
@@ -343,7 +369,10 @@
           "pr-label-validation"
         ]
       },
-      "status": "Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Reviewers assigned: @Arpit Agarwal and @Adarsh Kullachi. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-ml-tpu-v6e-onspot-slurm (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 20 passed, 67 pending (92 total)."
+      "status": "Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Reviewers assigned: @Arpit Agarwal and @Adarsh Kullachi. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-ml-tpu-v6e-onspot-slurm (hpc-toolkit-dev), multi-approvers / multi-approvers, pr-label-validation), 20 passed, 67 pending (92 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6533,
@@ -388,7 +417,10 @@
           "sync-assignees"
         ]
       },
-      "status": "Awaiting @siddhartha-quad to rebase onto develop and re-run pre-commit and CI checks. Reviewers assigned: @Arpit Agarwal and @Adarsh Kullachi. CI checks: 3 failed (Build (508417052821), multi-approvers / multi-approvers, sync-assignees), 18 passed, 61 pending (83 total)."
+      "status": "Awaiting @siddhartha-quad to rebase onto develop and re-run pre-commit and CI checks. Reviewers assigned: @Arpit Agarwal and @Adarsh Kullachi. CI checks: 3 failed (Build (508417052821), multi-approvers / multi-approvers, sync-assignees), 18 passed, 61 pending (83 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6550,
@@ -433,47 +465,10 @@
           "sync-assignees"
         ]
       },
-      "status": "Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-skills-full-eval (hpc-toolkit-dev), multi-approvers / multi-approvers, sync-assignees), 19 passed, 68 pending (91 total)."
-    },
-    {
-      "number": 6578,
-      "pr_id": "#6578",
-      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6578",
-      "daily_change": "Status Updated",
-      "title": "Update CAE Slurm blueprint with H4D RDMA, C4D-highmem, G4 GPUs, and Managed Lustre",
-      "author": "jrossthomson",
-      "contributor_type": "External",
-      "base_branch": "develop",
-      "labels": "release-improvements, release-breaking-changes, external",
-      "created_on": "2026-10-28",
-      "created_iso": "2026-10-28",
-      "last_action_on": "2026-12-09",
-      "last_action_iso": "2026-12-09",
-      "days_open": 42,
-      "days_inactive": 0,
-      "pr_bucket": "Stale PR",
-      "diff_summary": "20c | 9f (+600/-163)",
-      "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Arpit Agarwal",
-      "approvals": "-",
-      "changes_requested": "-",
-      "pending_reviewers": "-",
-      "pending_list": [],
-      "changes_req_list": [],
-      "approved_list": [],
-      "conflicts": "No",
-      "ci_summary": {
-        "total": 93,
-        "passed": 27,
-        "failed": 1,
-        "pending": 62,
-        "neutral": 3,
-        "failed_names": [
-          "multi-approvers / multi-approvers"
-        ]
-      },
-      "status": "Author @jrossthomson pushed updated commits on 2026-12-09 addressing feedback from @Arpit Agarwal; awaiting re-review. CI checks: 1 failed (multi-approvers / multi-approvers), 27 passed, 62 pending (93 total)."
+      "status": "Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (PR-test-skills-full-eval (hpc-toolkit-dev), multi-approvers / multi-approvers, sync-assignees), 19 passed, 68 pending (91 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6590,
@@ -487,33 +482,40 @@
       "labels": "release-chore, external",
       "created_on": "2026-10-29",
       "created_iso": "2026-10-29",
-      "last_action_on": "2026-12-08",
-      "last_action_iso": "2026-12-08",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
       "days_open": 41,
-      "days_inactive": 1,
+      "days_inactive": 0,
       "pr_bucket": "Stale PR",
-      "diff_summary": "20c | 25f (+966/-136)",
+      "diff_summary": "22c | 20f (+848/-110)",
       "merge_ci_state": "Review / Checks Required",
       "category": "Awaiting Re-Review",
       "waiting_on": "Reviewer: @Neelabh Goyal",
       "approvals": "-",
-      "changes_requested": "-",
-      "pending_reviewers": "-",
-      "pending_list": [],
-      "changes_req_list": [],
+      "changes_requested": "@Neelabh Goyal",
+      "pending_reviewers": "@Neelabh Goyal",
+      "pending_list": [
+        "@Neelabh Goyal"
+      ],
+      "changes_req_list": [
+        "@Neelabh Goyal"
+      ],
       "approved_list": [],
       "conflicts": "No",
       "ci_summary": {
         "total": 83,
-        "passed": 18,
+        "passed": 19,
         "failed": 1,
-        "pending": 61,
+        "pending": 60,
         "neutral": 3,
         "failed_names": [
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @deepakrajk-quad pushed updated commits on 2026-12-08 addressing feedback from @Neelabh Goyal; awaiting re-review. CI checks: 1 failed (multi-approvers / multi-approvers), 18 passed, 61 pending (83 total)."
+      "status": "Author @deepakrajk-quad pushed updated commits on 2026-12-09 addressing review feedback; awaiting re-review from @Neelabh Goyal. CI checks: 1 failed (multi-approvers / multi-approvers), 19 passed, 60 pending (83 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6671,
@@ -557,7 +559,10 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Awaiting @aslam-quad to rebase onto develop and re-run pre-commit and CI checks. Author replied to review comments on 2026-11-30. CI checks: 1 failed (multi-approvers / multi-approvers), 23 passed, 60 pending (87 total)."
+      "status": "Awaiting @aslam-quad to rebase onto develop and re-run pre-commit and CI checks. Author replied to review comments on 2026-11-30. CI checks: 1 failed (multi-approvers / multi-approvers), 23 passed, 60 pending (87 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6707,
@@ -571,43 +576,48 @@
       "labels": "release-chore, external",
       "created_on": "2026-11-18",
       "created_iso": "2026-11-18",
-      "last_action_on": "2026-12-08",
-      "last_action_iso": "2026-12-08",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
       "days_open": 21,
-      "days_inactive": 1,
+      "days_inactive": 0,
       "pr_bucket": "Stale PR",
       "diff_summary": "16c | 17f (+1487/-138)",
       "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Neelabh Goyal, @Swarna Bharathi Mantena, and @Adarsh Kullachi",
+      "category": "Changes Requested",
+      "waiting_on": "Author (@aslam-quad)",
       "approvals": "-",
-      "changes_requested": "-",
-      "pending_reviewers": "@Neelabh Goyal, @Swarna Bharathi Mantena, @Adarsh Kullachi",
+      "changes_requested": "@Neelabh Goyal",
+      "pending_reviewers": "@Swarna Bharathi Mantena, @Adarsh Kullachi",
       "pending_list": [
-        "@Neelabh Goyal",
         "@Swarna Bharathi Mantena",
         "@Adarsh Kullachi"
       ],
-      "changes_req_list": [],
+      "changes_req_list": [
+        "@Neelabh Goyal"
+      ],
       "approved_list": [],
       "conflicts": "No",
       "ci_summary": {
         "total": 84,
-        "passed": 25,
-        "failed": 1,
+        "passed": 24,
+        "failed": 2,
         "pending": 55,
         "neutral": 3,
         "failed_names": [
-          "multi-approvers / multi-approvers"
+          "multi-approvers / multi-approvers",
+          "sync-assignees"
         ]
       },
-      "status": "Author @aslam-quad pushed updated commits on 2026-12-08 addressing review feedback; awaiting re-review from @Neelabh Goyal, @Swarna Bharathi Mantena, and @Adarsh Kullachi. CI checks: 1 failed (multi-approvers / multi-approvers), 25 passed, 55 pending (84 total)."
+      "status": "Changes requested by @Neelabh Goyal on 2026-12-09; awaiting updated commits or response from @aslam-quad. Additional review requested from @Swarna Bharathi Mantena and @Adarsh Kullachi. CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 24 passed, 55 pending (84 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6751,
       "pr_id": "#6751",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6751",
-      "daily_change": "Unchanged",
+      "daily_change": "Status Updated",
       "title": "feat(ofe): deploy through gcluster instead of calling Terraform directly",
       "author": "scott-nag",
       "contributor_type": "External",
@@ -621,9 +631,9 @@
       "days_inactive": 8,
       "pr_bucket": "Stale PR",
       "diff_summary": "8c | 26f (+1570/-1147)",
-      "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Vivek Vikram Singh and @Shubham Pal",
+      "merge_ci_state": "Merge Conflicts",
+      "category": "Merge Conflicts",
+      "waiting_on": "Author (@scott-nag) & @Vivek Vikram Singh and @Shubham Pal",
       "approvals": "-",
       "changes_requested": "@Shubham Pal",
       "pending_reviewers": "@Vivek Vikram Singh, @Shubham Pal",
@@ -635,7 +645,7 @@
         "@Shubham Pal"
       ],
       "approved_list": [],
-      "conflicts": "No",
+      "conflicts": "Yes",
       "ci_summary": {
         "total": 84,
         "passed": 15,
@@ -647,7 +657,10 @@
           "sync-assignees"
         ]
       },
-      "status": "Author @scott-nag pushed updated commits on 2026-12-01 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 15 passed, 62 pending (84 total)."
+      "status": "Author @scott-nag pushed updated commits on 2026-12-01 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. Merge conflicts with develop must be resolved via rebase. CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 15 passed, 62 pending (84 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6753,
@@ -667,8 +680,8 @@
       "days_inactive": 0,
       "pr_bucket": "Stale PR",
       "diff_summary": "1c | 20f (+2570/-3)",
-      "merge_ci_state": "Review / Checks Required",
-      "category": "Changes Requested",
+      "merge_ci_state": "Merge Conflicts",
+      "category": "Merge Conflicts",
       "waiting_on": "Author (@louisbailleul)",
       "approvals": "-",
       "changes_requested": "@Swarna Bharathi Mantena",
@@ -678,7 +691,7 @@
         "@Swarna Bharathi Mantena"
       ],
       "approved_list": [],
-      "conflicts": "No",
+      "conflicts": "Yes",
       "ci_summary": {
         "total": 94,
         "passed": 23,
@@ -755,13 +768,20 @@
           "pre-commit-highest-dependencies"
         ]
       },
-      "status": "Review feedback posted by @Swarna Bharathi Mantena on 2026-12-09; awaiting response or code update from @louisbailleul. CI checks: 67 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +64 more), 23 passed, 0 pending (94 total)."
+      "status": "Review feedback posted by @Swarna Bharathi Mantena on 2026-12-09; awaiting response or code update from @louisbailleul. Merge conflicts with develop must be resolved via rebase. CI checks: 67 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +64 more), 23 passed, 0 pending (94 total).",
+      "required_failed": [
+        "PR-Go-1-26-build-test (hpc-toolkit-dev)",
+        "PR-validation (hpc-toolkit-dev)",
+        "multi-approvers / multi-approvers",
+        "pre-commit",
+        "pre-commit-highest-dependencies"
+      ]
     },
     {
       "number": 6782,
       "pr_id": "#6782",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6782",
-      "daily_change": "Status Updated",
+      "daily_change": "Unchanged",
       "title": "feat(job): support TPU 7x twisted torus topologies and update slice-controller RBAC",
       "author": "PKath11",
       "contributor_type": "External",
@@ -795,7 +815,8 @@
         "neutral": 2,
         "failed_names": []
       },
-      "status": "Author @PKath11 pushed updated commits on 2026-12-08 addressing review feedback; awaiting re-review from @Vivek Vikram Singh. CI checks: 4 passed, 62 pending (68 total, 0 failed)."
+      "status": "Author @PKath11 pushed updated commits on 2026-12-08 addressing review feedback; awaiting re-review from @Vivek Vikram Singh. CI checks: 4 passed, 62 pending (68 total, 0 failed).",
+      "required_failed": []
     },
     {
       "number": 6793,
@@ -905,52 +926,58 @@
           "sync-assignees"
         ]
       },
-      "status": "Awaiting initial review from @Adarsh Kullachi and @Ishita Chail (Gemini Code Assist suggestions posted on the diff). CI checks: 68 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-skills-smoke-eval (hpc-toolkit-dev) +65 more), 17 passed, 0 pending (87 total)."
+      "status": "Awaiting initial review from @Adarsh Kullachi and @Ishita Chail (Gemini Code Assist suggestions posted on the diff). CI checks: 68 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-skills-smoke-eval (hpc-toolkit-dev) +65 more), 17 passed, 0 pending (87 total).",
+      "required_failed": [
+        "PR-Go-1-26-build-test (hpc-toolkit-dev)",
+        "PR-validation (hpc-toolkit-dev)",
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6804,
       "pr_id": "#6804",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6804",
-      "daily_change": "Unchanged",
+      "daily_change": "Status Updated",
       "title": "fix(gke/job): bring filestore:// gateways to lifecycle, RBAC, and naming parity",
       "author": "deepakrajk-quad",
       "contributor_type": "Quadrant (-quad)",
       "base_branch": "develop",
-      "labels": "release-chore, external",
+      "labels": "release-bugfix, external",
       "created_on": "2026-12-02",
       "created_iso": "2026-12-02",
-      "last_action_on": "2026-12-07",
-      "last_action_iso": "2026-12-07",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
       "days_open": 7,
-      "days_inactive": 2,
+      "days_inactive": 0,
       "pr_bucket": "New PR",
-      "diff_summary": "4c | 4f (+392/-31)",
+      "diff_summary": "5c | 4f (+519/-42)",
       "merge_ci_state": "Review / Checks Required",
-      "category": "Changes Requested",
-      "waiting_on": "Author (@deepakrajk-quad)",
+      "category": "Awaiting Re-Review",
+      "waiting_on": "Reviewer: @Neelabh Goyal and @Saara Tyagi",
       "approvals": "-",
-      "changes_requested": "@Neelabh Goyal",
-      "pending_reviewers": "@Saara Tyagi",
+      "changes_requested": "-",
+      "pending_reviewers": "@Neelabh Goyal, @Saara Tyagi",
       "pending_list": [
+        "@Neelabh Goyal",
         "@Saara Tyagi"
       ],
-      "changes_req_list": [
-        "@Neelabh Goyal"
-      ],
+      "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
       "ci_summary": {
-        "total": 84,
-        "passed": 18,
-        "failed": 2,
+        "total": 91,
+        "passed": 26,
+        "failed": 1,
         "pending": 62,
         "neutral": 2,
         "failed_names": [
-          "multi-approvers / multi-approvers",
-          "sync-assignees"
+          "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Review feedback posted by @Neelabh Goyal on 2026-12-07; awaiting response or code update from @deepakrajk-quad. Also pending review from @Saara Tyagi. CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 18 passed, 62 pending (84 total)."
+      "status": "Author @deepakrajk-quad pushed updated commits on 2026-12-09 addressing review feedback; awaiting re-review from @Neelabh Goyal and @Saara Tyagi. CI checks: 1 failed (multi-approvers / multi-approvers), 26 passed, 62 pending (91 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6809,
@@ -993,13 +1020,16 @@
           "sync-assignees"
         ]
       },
-      "status": "Awaiting initial review from @agrawalkhushi18 (Gemini Code Assist suggestions posted on the diff). CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 18 passed, 61 pending (84 total)."
+      "status": "Awaiting initial review from @agrawalkhushi18 (Gemini Code Assist suggestions posted on the diff). CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 18 passed, 61 pending (84 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6810,
       "pr_id": "#6810",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6810",
-      "daily_change": "Status Updated",
+      "daily_change": "Unchanged",
       "title": "fix(job): gate Pathways head and worker --mount volumes and GCSFuse",
       "author": "siddhartha-quad",
       "contributor_type": "Quadrant (-quad)",
@@ -1036,7 +1066,10 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Review feedback posted by @agrawalkhushi18 on 2026-12-08; awaiting response or code update from @siddhartha-quad. CI checks: 2 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers), 19 passed, 62 pending (86 total)."
+      "status": "Review feedback posted by @agrawalkhushi18 on 2026-12-08; awaiting response or code update from @siddhartha-quad. CI checks: 2 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers), 19 passed, 62 pending (86 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6816,
@@ -1082,50 +1115,57 @@
           "sync-assignees"
         ]
       },
-      "status": "Gemini review suggestions and merge conflicts against develop need resolution by @scott-nag; awaiting review from @Adarsh Kullachi and @Shubham Pal. CI checks: 4 failed (multi-approvers / multi-approvers, pre-commit, pre-commit-highest-dependencies +1 more), 16 passed, 61 pending (84 total)."
+      "status": "Gemini review suggestions and merge conflicts against develop need resolution by @scott-nag; awaiting review from @Adarsh Kullachi and @Shubham Pal. CI checks: 4 failed (multi-approvers / multi-approvers, pre-commit, pre-commit-highest-dependencies +1 more), 16 passed, 61 pending (84 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers",
+        "pre-commit",
+        "pre-commit-highest-dependencies"
+      ]
     },
     {
-      "number": 6828,
-      "pr_id": "#6828",
-      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6828",
+      "number": 6829,
+      "pr_id": "#6829",
+      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6829",
       "daily_change": "New",
-      "title": "fix(ci): gate emergency-hotfix-priority on _HEAD_BRANCH in Cloud Build YAML",
-      "author": "aslam-quad",
+      "title": "fix(config): load AcceleratorShorthandMap from machine_mappings.json",
+      "author": "deepakrajk-quad",
       "contributor_type": "Quadrant (-quad)",
       "base_branch": "develop",
-      "labels": "release-chore, external",
+      "labels": "release-bugfix, external",
       "created_on": "2026-12-07",
       "created_iso": "2026-12-07",
-      "last_action_on": "2026-12-08",
-      "last_action_iso": "2026-12-08",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
       "days_open": 2,
-      "days_inactive": 1,
+      "days_inactive": 0,
       "pr_bucket": "New PR",
-      "diff_summary": "6c | 67f (+656/-116)",
+      "diff_summary": "2c | 6f (+179/-71)",
       "merge_ci_state": "Review / Checks Required",
       "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Neelabh Goyal and @Swarna Bharathi Mantena",
+      "waiting_on": "Reviewer: @agrawalkhushi18",
       "approvals": "-",
       "changes_requested": "-",
-      "pending_reviewers": "@Neelabh Goyal, @Swarna Bharathi Mantena",
+      "pending_reviewers": "@agrawalkhushi18",
       "pending_list": [
-        "@Neelabh Goyal",
-        "@Swarna Bharathi Mantena"
+        "@agrawalkhushi18"
       ],
       "changes_req_list": [],
       "approved_list": [],
       "conflicts": "No",
       "ci_summary": {
-        "total": 85,
-        "passed": 20,
+        "total": 92,
+        "passed": 28,
         "failed": 1,
-        "pending": 61,
-        "neutral": 3,
+        "pending": 62,
+        "neutral": 1,
         "failed_names": [
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @aslam-quad pushed updated commits on 2026-12-08 addressing review feedback; awaiting re-review from @Neelabh Goyal and @Swarna Bharathi Mantena. CI checks: 1 failed (multi-approvers / multi-approvers), 20 passed, 61 pending (85 total)."
+      "status": "Author @deepakrajk-quad pushed follow-up commits on 2026-12-09; awaiting review from @agrawalkhushi18. CI checks: 1 failed (multi-approvers / multi-approvers), 28 passed, 62 pending (92 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6835,
@@ -1139,10 +1179,10 @@
       "labels": "release-version-updates, external",
       "created_on": "2026-12-07",
       "created_iso": "2026-12-07",
-      "last_action_on": "2026-12-08",
-      "last_action_iso": "2026-12-08",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
       "days_open": 2,
-      "days_inactive": 1,
+      "days_inactive": 0,
       "pr_bucket": "New PR",
       "diff_summary": "1c | 7f (+42/-16)",
       "merge_ci_state": "Review / Checks Required",
@@ -1160,80 +1200,19 @@
       "conflicts": "No",
       "ci_summary": {
         "total": 88,
-        "passed": 18,
-        "failed": 66,
-        "pending": 0,
+        "passed": 19,
+        "failed": 2,
+        "pending": 63,
         "neutral": 4,
         "failed_names": [
-          "PR-Go-1-26-build-test (hpc-toolkit-dev)",
-          "PR-ofe-venv (hpc-toolkit-dev)",
-          "PR-test-ansible-vm (hpc-toolkit-dev)",
-          "PR-test-batch (hpc-toolkit-dev)",
-          "PR-test-batch-mpi (hpc-toolkit-dev)",
-          "PR-test-chrome-remote-desktop (hpc-toolkit-dev)",
-          "PR-test-e2e (hpc-toolkit-dev)",
-          "PR-test-gcluster-dockerfile (hpc-toolkit-dev)",
-          "PR-test-gke (hpc-toolkit-dev)",
-          "PR-test-gke-a2-highgpu-kueue-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-a3-highgpu-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-a3-megagpu-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-a3-ultragpu-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-a4-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-g4-confidential (hpc-toolkit-dev)",
-          "PR-test-gke-g4-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-h4d-onspot (hpc-toolkit-dev)",
-          "PR-test-gke-inactive-reservation (hpc-toolkit-dev)",
-          "PR-test-gke-managed-hyperdisk (hpc-toolkit-dev)",
-          "PR-test-gke-managed-lustre (hpc-toolkit-dev)",
-          "PR-test-gke-storage (hpc-toolkit-dev)",
-          "PR-test-gke-tpu-7x (hpc-toolkit-dev)",
-          "PR-test-gke-tpu-v5e (hpc-toolkit-dev)",
-          "PR-test-gke-tpu-v5p (hpc-toolkit-dev)",
-          "PR-test-gke-tpu-v6e (hpc-toolkit-dev)",
-          "PR-test-h4d-vm (hpc-toolkit-dev)",
-          "PR-test-hcls (hpc-toolkit-dev)",
-          "PR-test-hpc-build-slurm-image (hpc-toolkit-dev)",
-          "PR-test-hpc-enterprise-slurm (hpc-toolkit-dev)",
-          "PR-test-htc-slurm (hpc-toolkit-dev)",
-          "PR-test-htcondor (hpc-toolkit-dev)",
-          "PR-test-ml-a3-highgpu-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-a3-megagpu-onspot-slurm-ubuntu (hpc-toolkit-dev)",
-          "PR-test-ml-a3-ultragpu-onspot-jbvms (hpc-toolkit-dev)",
-          "PR-test-ml-a3-ultragpu-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-a4-highgpu-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-a4x-highgpu-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-g4-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-gke (hpc-toolkit-dev)",
-          "PR-test-ml-gke-e2e (hpc-toolkit-dev)",
-          "PR-test-ml-h4d-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-tpu-v5e-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-tpu-v5p-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-tpu-v6e-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-tpu7x-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-monitoring (hpc-toolkit-dev)",
-          "PR-test-netapp-volumes (hpc-toolkit-dev)",
-          "PR-test-novnc-desktop (hpc-toolkit-dev)",
-          "PR-test-packer (hpc-toolkit-dev)",
-          "PR-test-pfs-managed-lustre-slurm (hpc-toolkit-dev)",
-          "PR-test-pfs-managed-lustre-vm (hpc-toolkit-dev)",
-          "PR-test-slurm-flex (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-reconfig-size (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-rocky9 (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-simple-job-completion (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-ssd (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-startup-scripts (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-topology (hpc-toolkit-dev)",
-          "PR-test-slurm-gcp-v6-ubuntu (hpc-toolkit-dev)",
-          "PR-test-slurm-gke (hpc-toolkit-dev)",
-          "PR-test-slurm-storage (hpc-toolkit-dev)",
-          "PR-test-spack-gromacs (hpc-toolkit-dev)",
-          "PR-test-vm-storage (hpc-toolkit-dev)",
-          "PR-validation (hpc-toolkit-dev)",
           "multi-approvers / multi-approvers",
           "sync-assignees"
         ]
       },
-      "status": "Awaiting initial review from @Vivek Vikram Singh and @Shubham Pal (Gemini Code Assist suggestions posted on the diff). CI checks: 66 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +63 more), 18 passed, 0 pending (88 total)."
+      "status": "Awaiting initial review from @Vivek Vikram Singh and @Shubham Pal (Gemini Code Assist suggestions posted on the diff). CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 19 passed, 63 pending (88 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     },
     {
       "number": 6846,
@@ -1252,10 +1231,10 @@
       "days_open": 0,
       "days_inactive": 0,
       "pr_bucket": "New PR",
-      "diff_summary": "1c | 11f (+1056/-2)",
-      "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Review",
-      "waiting_on": "Reviewer: @Ishita Chail and @Vivek Vikram Singh",
+      "diff_summary": "1c | 11f (+1051/-2)",
+      "merge_ci_state": "Merge Conflicts",
+      "category": "Merge Conflicts",
+      "waiting_on": "Author (@juntangc) & @Ishita Chail and @Vivek Vikram Singh",
       "approvals": "-",
       "changes_requested": "-",
       "pending_reviewers": "@Ishita Chail, @Vivek Vikram Singh",
@@ -1265,7 +1244,7 @@
       ],
       "changes_req_list": [],
       "approved_list": [],
-      "conflicts": "No",
+      "conflicts": "Yes",
       "ci_summary": {
         "total": 68,
         "passed": 1,
@@ -1339,7 +1318,57 @@
           "PR-validation (hpc-toolkit-dev)"
         ]
       },
-      "status": "Awaiting initial review from @Ishita Chail and @Vivek Vikram Singh (Gemini Code Assist suggestions posted on the diff). CI checks: 64 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +61 more), 1 passed, 0 pending (68 total)."
+      "status": "Gemini review suggestions and merge conflicts against develop need resolution by @juntangc; awaiting review from @Ishita Chail and @Vivek Vikram Singh. CI checks: 64 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +61 more), 1 passed, 0 pending (68 total).",
+      "required_failed": [
+        "PR-Go-1-26-build-test (hpc-toolkit-dev)",
+        "PR-validation (hpc-toolkit-dev)"
+      ]
+    },
+    {
+      "number": 6852,
+      "pr_id": "#6852",
+      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6852",
+      "daily_change": "New",
+      "title": "fix(startup-script,wait-for-startup): fix Ubuntu 24.04 startup timeouts",
+      "author": "aslam-quad",
+      "contributor_type": "Quadrant (-quad)",
+      "base_branch": "develop",
+      "labels": "release-chore, external",
+      "created_on": "2026-12-09",
+      "created_iso": "2026-12-09",
+      "last_action_on": "2026-12-09",
+      "last_action_iso": "2026-12-09",
+      "days_open": 0,
+      "days_inactive": 0,
+      "pr_bucket": "New PR",
+      "diff_summary": "2c | 6f (+388/-41)",
+      "merge_ci_state": "Review / Checks Required",
+      "category": "Awaiting Review",
+      "waiting_on": "Reviewer: @Neelabh Goyal and @Adarsh Kullachi",
+      "approvals": "-",
+      "changes_requested": "-",
+      "pending_reviewers": "@Neelabh Goyal, @Adarsh Kullachi",
+      "pending_list": [
+        "@Neelabh Goyal",
+        "@Adarsh Kullachi"
+      ],
+      "changes_req_list": [],
+      "approved_list": [],
+      "conflicts": "No",
+      "ci_summary": {
+        "total": 84,
+        "passed": 24,
+        "failed": 1,
+        "pending": 56,
+        "neutral": 3,
+        "failed_names": [
+          "multi-approvers / multi-approvers"
+        ]
+      },
+      "status": "Awaiting initial review from @Neelabh Goyal and @Adarsh Kullachi (Gemini Code Assist suggestions posted on the diff). CI checks: 1 failed (multi-approvers / multi-approvers), 24 passed, 56 pending (84 total).",
+      "required_failed": [
+        "multi-approvers / multi-approvers"
+      ]
     }
   ]
 }
