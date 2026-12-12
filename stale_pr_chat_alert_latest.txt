@@ -1,0 +1,134 @@
+Hi Team,
+External PRs daily report (2026-12-12 — 21 open: 11 New <14d, 10 Stale 14-100d):
+
+Resolved since previous report : #6782 (Merged)
+
+=== New PRs (< 14 days) (11) ===
+
+PR ID : [#6793](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6793)
+Title : feat(ocs): add Open Cluster Scheduler modules and example blueprint
+Author : dgruber
+Last action taken on : 2026-12-07
+Status : Awaiting initial review from @Adarsh Kullachi and @Ishita Chail (Gemini Code Assist suggestions posted on the diff).
+
+PR ID : [#6804](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6804)
+Title : fix(gke/job): bring filestore:// gateways to lifecycle, RBAC, and naming parity
+Author : deepakrajk-quad
+Last action taken on : 2026-12-11
+Status : Author @deepakrajk-quad pushed updated commits on 2026-12-11 addressing review feedback; awaiting re-review from @Saara Tyagi. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6809](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6809)
+Title : feat(kubectl-apply): upgrade Kueue to v0.21.0 and exclude DRA classes
+Author : sriram-quad
+Last action taken on : 2026-12-11
+Status : Author @sriram-quad pushed updated commits on 2026-12-11 addressing feedback from @agrawalkhushi18; awaiting re-review.
+
+PR ID : [#6810](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6810)
+Title : fix(job): gate Pathways head and worker --mount volumes and GCSFuse
+Author : siddhartha-quad
+Last action taken on : 2026-12-11
+Status : Author @siddhartha-quad pushed updated commits on 2026-12-11 addressing review feedback; awaiting re-review from @agrawalkhushi18. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6816](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6816)
+Title : fix(vm-instance, batch-job-template): let VM's service account read startup scripts
+Author : scott-nag
+Last action taken on : 2026-12-10
+Status : Changes requested by @Shubham Pal on 2026-12-10; awaiting updated commits or response from @scott-nag. Additional review requested from @Adarsh Kullachi. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6829](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6829)
+Title : fix(config): load AcceleratorShorthandMap from machine_mappings.json
+Author : deepakrajk-quad
+Last action taken on : 2026-12-09
+Status : Gemini review suggestions and merge conflicts against develop need resolution by @deepakrajk-quad; awaiting review from @agrawalkhushi18.
+
+PR ID : [#6835](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6835)
+Title : Update agentgateway GKE blueprint to v1.8.1
+Author : danehans
+Last action taken on : 2026-12-10
+Status : Author @danehans pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Vivek Vikram Singh.
+
+PR ID : [#6837](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6837)
+Title : feat(job): add --pathways-sidecar-env for colocated Python sidecar
+Author : sriram-quad
+Last action taken on : 2026-12-08
+Status : Awaiting initial review from @agrawalkhushi18 (Gemini Code Assist suggestions posted on the diff).
+
+PR ID : [#6846](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6846)
+Title : feat(examples): add Slurm hybrid cloud burst blueprints and instructi…
+Author : juntangc
+Last action taken on : 2026-12-09
+Status : Gemini review suggestions and merge conflicts against develop need resolution by @juntangc; awaiting review from @Ishita Chail and @Vivek Vikram Singh.
+
+PR ID : [#6852](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6852)
+Title : fix(startup-script,wait-for-startup): Ubuntu 24.04 startup timeouts
+Author : aslam-quad
+Last action taken on : 2026-12-10
+Status : Author @aslam-quad pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Neelabh Goyal, @Arpit Agarwal, and @Adarsh Kullachi.
+
+PR ID : [#6865](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6865)
+Title : Add Slurm blueprint, runtime scripts, and agent skills for AlphaEvolve
+Author : hamadfadi
+Last action taken on : 2026-12-11
+Status : Awaiting initial review from @Wenjun Wu and @Jiaqi Cao (Gemini Code Assist suggestions posted on the diff).
+
+=== Stale PRs (14-100 days) (10) ===
+
+PR ID : [#6429](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6429)
+Title : update Slurm login metadata in place
+Author : aslam-quad
+Last action taken on : 2026-12-09
+Status : Awaiting initial review from @Arpit Agarwal (Gemini Code Assist suggestions posted on the diff).
+
+PR ID : [#6493](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6493)
+Title : docs(ofe): correct inaccuracies and stale content in OFE documentation
+Author : ek-nag
+Last action taken on : 2026-12-01
+Status : Changes requested by @Adarsh Kullachi on 2026-11-01 (after 1 approval from @Vivek Vikram Singh); awaiting updated commits from @ek-nag. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6495](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6495)
+Title : feat(cloudsql): add a general-purpose Cloud SQL database module
+Author : ep-nag
+Last action taken on : 2026-12-04
+Status : Author @ep-nag pushed updated commits on 2026-12-03 addressing feedback from @Vivek Vikram Singh; awaiting re-review.
+
+PR ID : [#6499](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6499)
+Title : feat(modules): add instructions community module
+Author : jacobw125
+Last action taken on : 2026-12-07
+Status : Has 1 approval from @Adarsh Kullachi, while @Neelabh Goyal left review comments awaiting follow-up from @jacobw125. Also awaiting review from @Arpit Agarwal.
+
+PR ID : [#6529](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6529)
+Title : feat(security/lldap-server): add LLDAP directory module with SSSD cli…
+Author : ek-nag
+Last action taken on : 2026-12-01
+Status : Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Reviewers assigned: @Arpit Agarwal and @Adarsh Kullachi. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6550](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6550)
+Title : fix(ofe): config-mode region and parser, teardown -y and small script…
+Author : ek-nag
+Last action taken on : 2026-12-01
+Status : Awaiting @ek-nag to rebase onto develop and re-run pre-commit and CI checks. Merge conflicts with develop must be resolved via rebase.
+
+PR ID : [#6590](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6590)
+Title : fix(builds) : resolve resource exhaustion by enabling dynamic zone selection
+Author : deepakrajk-quad
+Last action taken on : 2026-12-09
+Status : Author @deepakrajk-quad pushed updated commits on 2026-12-09 addressing review feedback; awaiting re-review from @Neelabh Goyal.
+
+PR ID : [#6671](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6671)
+Title : enable non-root NVIDIA GPU profiling on GPU blueprints
+Author : aslam-quad
+Last action taken on : 2026-12-11
+Status : Author @aslam-quad pushed updated commits on 2026-12-11 addressing review feedback; awaiting re-review from @Adarsh Kullachi.
+
+PR ID : [#6707](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6707)
+Title : decouple Managed Lustre zone selection from compute zone in ML tests
+Author : aslam-quad
+Last action taken on : 2026-12-11
+Status : Approved by @Swarna Bharathi Mantena (1 approval); awaiting 2nd review and LGTM from @Neelabh Goyal, @Arpit Agarwal, and @Adarsh Kullachi.
+
+PR ID : [#6751](https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6751)
+Title : feat(ofe): deploy through gcluster instead of calling Terraform directly
+Author : scott-nag
+Last action taken on : 2026-12-01
+Status : Author @scott-nag pushed updated commits on 2026-12-01 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. Merge conflicts with develop must be resolved via rebase.
