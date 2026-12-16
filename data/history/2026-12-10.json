@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
   "day_name": "Thu",
-  "generated_at": "2026-12-10 17:00 UTC+05:30",
-  "generated_epoch": 1796902292,
+  "generated_at": "2026-12-10 20:00 UTC+05:30",
+  "generated_epoch": 1796913105,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
-  "total_open_prs": 56,
+  "total_open_prs": 54,
   "resolved_since_prev": [],
   "rows": [
     {
@@ -1244,15 +1244,15 @@
       "conflicts": "No",
       "ci_summary": {
         "total": 84,
-        "passed": 21,
+        "passed": 23,
         "failed": 1,
-        "pending": 59,
+        "pending": 57,
         "neutral": 3,
         "failed_names": [
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @aslam-quad pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Neelabh Goyal, @Arpit Agarwal, and @Adarsh Kullachi. CI checks: 1 failed (multi-approvers / multi-approvers), 21 passed, 59 pending (84 total).",
+      "status": "Author @aslam-quad pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Neelabh Goyal, @Arpit Agarwal, and @Adarsh Kullachi. CI checks: 1 failed (multi-approvers / multi-approvers), 23 passed, 57 pending (84 total).",
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]

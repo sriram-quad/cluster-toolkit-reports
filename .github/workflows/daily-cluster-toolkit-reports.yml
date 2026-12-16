@@ -43,7 +43,88 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub Code Scanning only scans main (default setup), so develop alerts on
+  # GitHub go stale. The dashboard scans develop itself each day with CodeQL.
+  develop-ref:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.ref.outputs.sha }}
+    steps:
+    - name: Resolve upstream develop commit
+      id: ref
+      env:
+        REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+      run: |
+        SHA="$(git ls-remote "https://github.com/${REPO_NAME}.git" refs/heads/develop | cut -f1 || true)"
+        echo "develop commit: ${SHA:-none}"
+        echo "sha=${SHA}" >> "${GITHUB_OUTPUT}"
+
+  codeql-develop:
+    needs: develop-ref
+    if: ${{ needs.develop-ref.outputs.sha != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - language: go
+          codeql_language: go
+          build_mode: autobuild
+        - language: python
+          codeql_language: python
+          build_mode: none
+        - language: javascript
+          codeql_language: javascript-typescript
+          build_mode: none
+        - language: actions
+          codeql_language: actions
+          build_mode: none
+    steps:
+    - name: Checkout upstream develop
+      uses: actions/checkout@v4
+      with:
+        repository: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+        ref: ${{ needs.develop-ref.outputs.sha }}
+        path: src
+        persist-credentials: false
+
+    - name: Set up Go
+      if: ${{ matrix.language == 'go' }}
+      uses: actions/setup-go@v5
+      with:
+        go-version-file: src/go.mod
+        cache: false
+
+    - name: Initialize CodeQL
+      uses: github/codeql-action/init@v4
+      with:
+        languages: ${{ matrix.codeql_language }}
+        build-mode: ${{ matrix.build_mode }}
+        source-root: src
+
+    - name: Analyze develop with CodeQL
+      uses: github/codeql-action/analyze@v4
+      with:
+        category: /language:${{ matrix.language }}
+        upload: never
+        output: sarif-out
+        checkout_path: ${{ github.workspace }}/src
+
+    - name: Upload SARIF
+      uses: actions/upload-artifact@v4
+      with:
+        name: codeql-develop-sarif-${{ matrix.language }}
+        path: sarif-out/
+        retention-days: 7
+
   daily-reports:
+    needs: [develop-ref, codeql-develop]
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
@@ -74,6 +155,24 @@ jobs:
     - name: Merge already-published history and Code Scanning data
       run: |
         python3 tools/github/cluster_toolkit_reports/shared_state.py           --output-dir cluster_toolkit_reports           --remote "https://github.com/${GITHUB_REPOSITORY}.git"           --branch gh-pages
+
+    - name: Download develop CodeQL results
+      if: ${{ needs.develop-ref.outputs.sha != '' }}
+      continue-on-error: true
+      uses: actions/download-artifact@v4
+      with:
+        pattern: codeql-develop-sarif-*
+        merge-multiple: true
+        path: codeql-develop-sarif
+
+    - name: Record develop CodeQL findings (keeps last scan if incomplete)
+      if: ${{ needs.develop-ref.outputs.sha != '' }}
+      continue-on-error: true
+      env:
+        REPO_NAME: ${{ vars.CTK_REPORTS_TARGET_REPO || 'GoogleCloudPlatform/cluster-toolkit' }}
+        DEVELOP_SHA: ${{ needs.develop-ref.outputs.sha }}
+      run: |
+        python3 tools/github/cluster_toolkit_reports/codeql_develop_scan.py --sarif-dir codeql-develop-sarif --commit "${DEVELOP_SHA}" --repo "${REPO_NAME}" --output cluster_toolkit_reports/reports_cache/codeql_develop.json
 
     - name: Collect External PRs (New <14d & Stale 14-100d), Daily Report, and Excel Tracker
       env:
