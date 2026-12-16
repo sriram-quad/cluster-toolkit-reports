@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "day_name": "Wed",
-  "generated_at": "2026-12-16 19:24 UTC+05:30",
-  "generated_epoch": 1797429329,
+  "generated_at": "2026-12-16 19:50 UTC+05:30",
+  "generated_epoch": 1797430893,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
   "total_open_prs": 40,
@@ -768,17 +768,18 @@
       "pr_bucket": "New PR",
       "diff_summary": "2c | 8f (+45/-20)",
       "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Vivek Vikram Singh and @Shubham Pal",
-      "approvals": "-",
+      "category": "Approved (Needs 2nd Review)",
+      "waiting_on": "Reviewer: @Vivek Vikram Singh",
+      "approvals": "@Shubham Pal",
       "changes_requested": "-",
-      "pending_reviewers": "@Vivek Vikram Singh, @Shubham Pal",
+      "pending_reviewers": "@Vivek Vikram Singh",
       "pending_list": [
-        "@Vivek Vikram Singh",
-        "@Shubham Pal"
+        "@Vivek Vikram Singh"
       ],
       "changes_req_list": [],
-      "approved_list": [],
+      "approved_list": [
+        "@Shubham Pal"
+      ],
       "conflicts": "No",
       "ci_summary": {
         "total": 70,
@@ -788,7 +789,7 @@
         "neutral": 4,
         "failed_names": []
       },
-      "status": "Author @danehans pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. CI checks: 5 passed, 61 pending (70 total, 0 failed).",
+      "status": "Approved by @Shubham Pal (1 approval); awaiting 2nd review and LGTM from @Vivek Vikram Singh. CI checks: 5 passed, 61 pending (70 total, 0 failed).",
       "required_failed": []
     },
     {
