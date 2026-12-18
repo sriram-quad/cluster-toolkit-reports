@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
   "day_name": "Fri",
-  "generated_at": "2026-12-18 17:00 UTC+05:30",
-  "generated_epoch": 1797593489,
+  "generated_at": "2026-12-18 20:21 UTC+05:30",
+  "generated_epoch": 1797605529,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
-  "total_open_prs": 44,
+  "total_open_prs": 42,
   "resolved_since_prev": [],
   "rows": [
     {
@@ -472,18 +472,15 @@
       "ci_summary": {
         "total": 85,
         "passed": 29,
-        "failed": 5,
-        "pending": 51,
+        "failed": 2,
+        "pending": 54,
         "neutral": 0,
         "failed_names": [
-          "PR-test-ml-a3-highgpu-onspot-slurm (hpc-toolkit-dev)",
           "PR-test-ml-a3-megagpu-onspot-slurm-ubuntu (hpc-toolkit-dev)",
-          "PR-test-ml-a3-ultragpu-onspot-slurm (hpc-toolkit-dev)",
-          "PR-test-ml-a4-highgpu-onspot-slurm (hpc-toolkit-dev)",
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Approved by @Neelabh Goyal (1 approval); awaiting 2nd review and LGTM from @Arpit Agarwal, @Swarna Bharathi Mantena, and @Adarsh Kullachi. CI checks: 5 failed (PR-test-ml-a3-highgpu-onspot-slurm (hpc-toolkit-dev), PR-test-ml-a3-megagpu-onspot-slurm-ubuntu (hpc-toolkit-dev), PR-test-ml-a3-ultragpu-onspot-slurm (hpc-toolkit-dev) +2 more), 29 passed, 51 pending (85 total).",
+      "status": "Approved by @Neelabh Goyal (1 approval); awaiting 2nd review and LGTM from @Arpit Agarwal, @Swarna Bharathi Mantena, and @Adarsh Kullachi. CI checks: 2 failed (PR-test-ml-a3-megagpu-onspot-slurm-ubuntu (hpc-toolkit-dev), multi-approvers / multi-approvers), 29 passed, 54 pending (85 total).",
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]
@@ -492,7 +489,7 @@
       "number": 6751,
       "pr_id": "#6751",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6751",
-      "daily_change": "Unchanged",
+      "daily_change": "Status Updated",
       "title": "feat(ofe): deploy through gcluster instead of calling Terraform directly",
       "author": "scott-nag",
       "contributor_type": "External",
@@ -500,15 +497,15 @@
       "labels": "release-improvements, external",
       "created_on": "2026-11-25",
       "created_iso": "2026-11-25",
-      "last_action_on": "2026-12-16",
-      "last_action_iso": "2026-12-16",
+      "last_action_on": "2026-12-18",
+      "last_action_iso": "2026-12-18",
       "days_open": 23,
-      "days_inactive": 2,
+      "days_inactive": 0,
       "pr_bucket": "Stale PR",
-      "diff_summary": "11c | 34f (+2244/-1233)",
-      "merge_ci_state": "Merge Conflicts",
-      "category": "Merge Conflicts",
-      "waiting_on": "Author (@scott-nag) & @Vivek Vikram Singh and @Shubham Pal",
+      "diff_summary": "15c | 39f (+2435/-1248)",
+      "merge_ci_state": "Review / Checks Required",
+      "category": "Awaiting Re-Review",
+      "waiting_on": "Reviewer: @Vivek Vikram Singh and @Shubham Pal",
       "approvals": "-",
       "changes_requested": "-",
       "pending_reviewers": "@Vivek Vikram Singh, @Shubham Pal",
@@ -518,10 +515,10 @@
       ],
       "changes_req_list": [],
       "approved_list": [],
-      "conflicts": "Yes",
+      "conflicts": "No",
       "ci_summary": {
-        "total": 85,
-        "passed": 19,
+        "total": 84,
+        "passed": 18,
         "failed": 1,
         "pending": 62,
         "neutral": 3,
@@ -529,7 +526,7 @@
           "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @scott-nag pushed updated commits on 2026-12-16 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. Merge conflicts with develop must be resolved via rebase. CI checks: 1 failed (multi-approvers / multi-approvers), 19 passed, 62 pending (85 total).",
+      "status": "Author @scott-nag pushed updated commits on 2026-12-18 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. CI checks: 1 failed (multi-approvers / multi-approvers), 18 passed, 62 pending (84 total).",
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]
@@ -586,7 +583,7 @@
       "number": 6810,
       "pr_id": "#6810",
       "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6810",
-      "daily_change": "Unchanged",
+      "daily_change": "Status Updated",
       "title": "fix(job): gate Pathways head and worker --mount volumes and GCSFuse",
       "author": "siddhartha-quad",
       "contributor_type": "Quadrant (-quad)",
@@ -594,15 +591,15 @@
       "labels": "release-improvements, release-breaking-changes, external",
       "created_on": "2026-12-03",
       "created_iso": "2026-12-03",
-      "last_action_on": "2026-12-16",
-      "last_action_iso": "2026-12-16",
+      "last_action_on": "2026-12-18",
+      "last_action_iso": "2026-12-18",
       "days_open": 15,
-      "days_inactive": 2,
+      "days_inactive": 0,
       "pr_bucket": "Stale PR",
-      "diff_summary": "8c | 20f (+2124/-94)",
-      "merge_ci_state": "Merge Conflicts",
-      "category": "Merge Conflicts",
-      "waiting_on": "Author (@siddhartha-quad) & @Neelabh Goyal and @agrawalkhushi18",
+      "diff_summary": "4c | 21f (+2128/-97)",
+      "merge_ci_state": "Review / Checks Required",
+      "category": "Awaiting Re-Review",
+      "waiting_on": "Reviewer: @Neelabh Goyal and @agrawalkhushi18",
       "approvals": "-",
       "changes_requested": "-",
       "pending_reviewers": "@Neelabh Goyal, @agrawalkhushi18",
@@ -612,20 +609,18 @@
       ],
       "changes_req_list": [],
       "approved_list": [],
-      "conflicts": "Yes",
+      "conflicts": "No",
       "ci_summary": {
-        "total": 95,
-        "passed": 28,
-        "failed": 3,
-        "pending": 62,
-        "neutral": 2,
+        "total": 25,
+        "passed": 4,
+        "failed": 1,
+        "pending": 19,
+        "neutral": 1,
         "failed_names": [
-          "Cloud Docs PR Reminder",
-          "multi-approvers / multi-approvers",
-          "sync-assignees"
+          "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @siddhartha-quad pushed updated commits on 2026-12-16 addressing review feedback; awaiting re-review from @Neelabh Goyal and @agrawalkhushi18. Merge conflicts with develop must be resolved via rebase. CI checks: 3 failed (Cloud Docs PR Reminder, multi-approvers / multi-approvers, sync-assignees), 28 passed, 62 pending (95 total).",
+      "status": "Author @siddhartha-quad pushed updated commits on 2026-12-18 addressing review feedback; awaiting re-review from @Neelabh Goyal and @agrawalkhushi18. CI checks: 1 failed (multi-approvers / multi-approvers), 4 passed, 19 pending (25 total).",
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]
@@ -808,7 +803,7 @@
       "days_open": 7,
       "days_inactive": 0,
       "pr_bucket": "New PR",
-      "diff_summary": "6c | 12f (+1803/-64)",
+      "diff_summary": "8c | 13f (+1796/-64)",
       "merge_ci_state": "Review / Checks Required",
       "category": "Awaiting Re-Review",
       "waiting_on": "Reviewer: @Wenjun Wu, @Jiaqi Cao, and @Swarna Bharathi Mantena",
