@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
   "day_name": "Wed",
-  "generated_at": "2026-12-16 20:08 UTC+05:30",
-  "generated_epoch": 1797431977,
+  "generated_at": "2026-12-16 20:45 UTC+05:30",
+  "generated_epoch": 1797434161,
   "source": "Automated GitHub Fetch (5:00 PM Bot)",
   "repo": "GoogleCloudPlatform/cluster-toolkit",
-  "total_open_prs": 40,
+  "total_open_prs": 41,
   "resolved_since_prev": [
     {
       "number": 6809,
@@ -19,6 +19,19 @@
       "waiting_on": "Done",
       "prev_status": "Author @sriram-quad pushed updated commits on 2026-12-11 addressing review feedback; awaiting re-review from @agrawalkhushi18. CI checks: 9 failed (PR-test-gke-a3-highgpu-onspot (hpc-toolkit-dev), PR-test-gke-a3-megagpu-onspot (hpc-toolkit-dev), PR-test-gke-a3-ultragpu-onspot (hpc-toolkit-dev) +6 more), 72 passed, 0 pending (84 total).",
       "curr_status": "PR was closed without merging on 2026-12-16."
+    },
+    {
+      "number": 6835,
+      "pr_id": "#6835",
+      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6835",
+      "title": "Update agentgateway GKE blueprint to v1.8.1",
+      "author": "danehans",
+      "change_type": "Merged",
+      "prev_last_action": "2026-12-15",
+      "curr_last_action": "2026-12-16",
+      "waiting_on": "Done",
+      "prev_status": "Author @danehans pushed updated commits on 2026-12-10 addressing review feedback; awaiting re-review from @Vivek Vikram Singh and @Shubham Pal. CI checks: 64 failed (PR-Go-1-26-build-test (hpc-toolkit-dev), PR-ofe-venv (hpc-toolkit-dev), PR-test-ansible-vm (hpc-toolkit-dev) +61 more), 2 passed, 0 pending (69 total).",
+      "curr_status": "PR was merged by @Neelabh Goyal on 2026-12-16."
     },
     {
       "number": 6887,
@@ -484,29 +497,28 @@
       "pr_bucket": "Stale PR",
       "diff_summary": "24c | 20f (+989/-113)",
       "merge_ci_state": "Review / Checks Required",
-      "category": "Awaiting Re-Review",
-      "waiting_on": "Reviewer: @Neelabh Goyal",
-      "approvals": "-",
+      "category": "Approved (Ready / Pending Merge)",
+      "waiting_on": "Maintainers (Merge / 2nd Review)",
+      "approvals": "@Neelabh Goyal",
       "changes_requested": "-",
-      "pending_reviewers": "@Neelabh Goyal",
-      "pending_list": [
+      "pending_reviewers": "-",
+      "pending_list": [],
+      "changes_req_list": [],
+      "approved_list": [
         "@Neelabh Goyal"
       ],
-      "changes_req_list": [],
-      "approved_list": [],
       "conflicts": "No",
       "ci_summary": {
         "total": 85,
-        "passed": 19,
-        "failed": 2,
+        "passed": 20,
+        "failed": 1,
         "pending": 60,
         "neutral": 4,
         "failed_names": [
-          "multi-approvers / multi-approvers",
-          "sync-assignees"
+          "multi-approvers / multi-approvers"
         ]
       },
-      "status": "Author @deepakrajk-quad pushed updated commits on 2026-12-16 addressing review feedback; awaiting re-review from @Neelabh Goyal. CI checks: 2 failed (multi-approvers / multi-approvers, sync-assignees), 19 passed, 60 pending (85 total).",
+      "status": "Approved by @Neelabh Goyal (1 approval); ready for final maintainer verification/merge. CI checks: 1 failed (multi-approvers / multi-approvers), 20 passed, 60 pending (85 total).",
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]
@@ -748,49 +760,6 @@
       "required_failed": [
         "multi-approvers / multi-approvers"
       ]
-    },
-    {
-      "number": 6835,
-      "pr_id": "#6835",
-      "url": "https://github.com/GoogleCloudPlatform/cluster-toolkit/pull/6835",
-      "daily_change": "Status Updated",
-      "title": "Update agentgateway GKE blueprint to v1.8.1",
-      "author": "danehans",
-      "contributor_type": "External",
-      "base_branch": "develop",
-      "labels": "release-version-updates, external",
-      "created_on": "2026-12-07",
-      "created_iso": "2026-12-07",
-      "last_action_on": "2026-12-16",
-      "last_action_iso": "2026-12-16",
-      "days_open": 9,
-      "days_inactive": 0,
-      "pr_bucket": "New PR",
-      "diff_summary": "2c | 8f (+45/-20)",
-      "merge_ci_state": "Review / Checks Required",
-      "category": "Approved (Needs 2nd Review)",
-      "waiting_on": "Reviewer: @Vivek Vikram Singh",
-      "approvals": "@Shubham Pal",
-      "changes_requested": "-",
-      "pending_reviewers": "@Vivek Vikram Singh",
-      "pending_list": [
-        "@Vivek Vikram Singh"
-      ],
-      "changes_req_list": [],
-      "approved_list": [
-        "@Shubham Pal"
-      ],
-      "conflicts": "No",
-      "ci_summary": {
-        "total": 70,
-        "passed": 5,
-        "failed": 0,
-        "pending": 61,
-        "neutral": 4,
-        "failed_names": []
-      },
-      "status": "Approved by @Shubham Pal (1 approval); awaiting 2nd review and LGTM from @Vivek Vikram Singh. CI checks: 5 passed, 61 pending (70 total, 0 failed).",
-      "required_failed": []
     },
     {
       "number": 6846,
